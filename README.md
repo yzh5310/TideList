@@ -4,7 +4,7 @@
 
 歌单里收藏了几百首歌，出门前却不知道今天想听哪几首？打开潮汐音乐，边听边选。听到前奏就确定想听的歌，点「必听」。还有点犹豫的，先点「想听」，留到下一轮再挑。
 
-[下载 Windows 安装包](https://github.com/yzh5310/TideList/releases/latest/download/TideList-Setup.exe) · [下载 Android 安装包](https://github.com/yzh5310/TideList/releases/download/v0.3.5/TideList-0.3.5.apk) · [查看最新版本](https://github.com/yzh5310/TideList/releases/latest)
+[下载 Windows 安装包](https://github.com/yzh5310/TideList/releases/latest/download/TideList-Setup.exe) · [下载 Android 安装包](https://github.com/yzh5310/TideList/releases/download/v0.3.6/TideList-0.3.6.apk) · [查看最新版本](https://github.com/yzh5310/TideList/releases/latest)
 
 第一次打开，可以点 **「先体验一下」**，用模拟歌单试一轮，无需登录。想整理自己的歌单时，再连接网易云音乐。
 
@@ -40,7 +40,16 @@
 ## 安装与同步
 
 - **Windows 64 位**　下载 `TideList-Setup.exe`。当前安装包未做 Windows 代码签名。
-- **Android**　下载 `.apk` 安装。已安装 0.3.4 的用户可直接覆盖升级到 0.3.5。
-- **跨设备同步**　默认关闭，需要在电脑端先启用同步服务，再用同一网易云账号配对手机。使用「必听」前，请将两端都升级到 0.3.5 或更高版本，以免旧版无法读取新草稿。
+- **Android**　下载 `.apk` 安装。0.3.5 可以直接覆盖升级到 0.3.6。
 
-本仓库提供安装包和版本说明。[查看所有版本及文件校验值](https://github.com/yzh5310/TideList/releases)
+### 想在手机上接着电脑的进度选歌？
+
+公开版默认将选歌进度保存在本机，不连接作者的私人同步服务。只用一台设备，无需注册 Cloudflare 或设置服务器。
+
+需要跨端同步时，请在自己的 Cloudflare 账号下部署 Worker 和 D1 数据库。电脑和手机登录同一个网易云账号，在「设置 → 跨设备同步」中填写自己的服务地址，再用一次性配对码连接。服务费用和数据由部署者自行管理。
+
+**[让 AI 帮我部署 →](sync/README.md#复制给-ai帮我部署)**　复制指南里的整段提示词，发给豆包、WorkBuddy、Codex 等助手。无需把密码或管理码发给 AI。
+
+[手动配置指南](sync/README.md#1-创建自己的数据库) · [配对第二台设备](sync/README.md#4-让第二台设备接着选) · [常见问题](sync/README.md#常见问题)
+
+[查看所有版本及文件校验值](https://github.com/yzh5310/TideList/releases)
