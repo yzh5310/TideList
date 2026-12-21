@@ -1,0 +1,9 @@
+name = "tidelist-sync"
+main = "worker.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tidelist-sync"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
