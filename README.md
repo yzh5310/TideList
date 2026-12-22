@@ -6,7 +6,7 @@
 
 [下载 Windows 安装包](https://github.com/yzh5310/TideList/releases/latest/download/TideList-Setup.exe) · [下载 Android 安装包](https://github.com/yzh5310/TideList/releases/download/v0.3.7/TideList-0.3.7.apk) · [查看最新版本](https://github.com/yzh5310/TideList/releases/latest)
 
-[下载 macOS 测试版（Apple 芯片 / Intel）](https://github.com/yzh5310/TideList/releases/tag/v0.3.7-mac.1)　未经 Apple Developer ID 签名及公证，尚未在 Mac 真机验证，系统可能阻止启动。
+[下载 macOS 测试版（Apple 芯片 / Intel）](https://github.com/yzh5310/TideList/releases/tag/v0.3.7-mac.2)　未经 Apple Developer ID 签名及公证，尚未在 Mac 真机验证，系统可能阻止启动。
 
 第一次打开，可以点 **「先体验一下」**，用模拟歌单试一轮，无需登录。想整理自己的歌单时，再连接网易云音乐。
 
