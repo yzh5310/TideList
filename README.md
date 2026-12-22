@@ -4,13 +4,19 @@
 
 歌单里收藏了几百首歌，出门前却不知道今天想听哪几首？打开潮汐音乐，边听边选。听到前奏就确定想听的歌，点「必听」。还有点犹豫的，先点「想听」，留到下一轮再挑。
 
-[下载 Windows 安装包](https://github.com/yzh5310/TideList/releases/latest/download/TideList-Setup.exe) · [下载 Android 安装包](https://github.com/yzh5310/TideList/releases/download/v0.3.7/TideList-0.3.7.apk) · [查看最新版本](https://github.com/yzh5310/TideList/releases/latest)
+[下载 Windows 安装包](https://github.com/yzh5310/TideList/releases/latest/download/TideList-Setup.exe) · [下载 Android 安装包](https://github.com/yzh5310/TideList/releases/download/v0.3.8/TideList-0.3.8.apk) · [查看最新版本](https://github.com/yzh5310/TideList/releases/latest)
 
 [下载 macOS 测试版（Apple 芯片 / Intel）](https://github.com/yzh5310/TideList/releases/tag/v0.3.7-mac.2)　未经 Apple Developer ID 签名及公证，尚未在 Mac 真机验证，系统可能阻止启动。
 
 第一次打开，可以点 **「先体验一下」**，用模拟歌单试一轮，无需登录。想整理自己的歌单时，再连接网易云音乐。
 
 ## 边听边选
+
+Windows 和 Android 每次重新打开歌单开始初选时，都会重新洗牌。最近三次初选遇到的歌出现概率降低。点「继续选歌」会保留原来的顺序和进度。
+
+候选充足时，每 20 首里安排 9 首偏好较高的歌、5 首久未听的喜欢歌曲和 6 首探索歌曲。再次精选和必听规则不变。
+
+打开「设置 → 关于潮汐音乐 → 检查更新」可手动查询 GitHub 最新正式版，不会自动安装。
 
 手机上轻点按钮，电脑上也可以直接用方向键。
 
@@ -40,7 +46,7 @@
 - 重新选择普通想听、主动跳过或从已选中移除会取消优先。超时和播放失败会保留优先。
 - 手动排过顺序时，本次已选整体排在最前。确认置顶前可以预览完整顺序。
 
-试听顺序、偏好计分和「必听」免选一轮的规则保持不变。旧记录或跨设备同步记录如果缺少精选操作明细，部分历史选择可能无法还原。
+偏好计分和「必听」免选一轮的规则保持不变。旧记录或跨设备同步记录如果缺少精选操作明细，部分历史选择可能无法还原。
 
 ## 选到一半也可以停
 
@@ -53,7 +59,7 @@
 ## 安装与同步
 
 - **Windows 64 位**　下载 `TideList-Setup.exe`。当前安装包未做 Windows 代码签名。
-- **Android**　下载 `.apk` 安装。0.3.6 公开版可使用同签名的 0.3.7 安装包升级。
+- **Android**　下载 `.apk` 安装。0.3.7 公开版可使用同签名的 0.3.8 安装包升级。
 
 ### 想在手机上接着电脑的进度选歌？
 
