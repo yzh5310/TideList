@@ -8,11 +8,11 @@
 
 这是个人开发的独立第三方工具。连接网易云音乐使用非官方接口，可能遇到登录限制或接口失效。建议先用合成片段试一轮，再决定是否连接。[使用说明与免责声明](#使用说明与免责声明) · [隐私政策](#隐私政策) · [反馈问题](https://github.com/yzh5310/TideList/issues)
 
-[下载 Windows 安装包](https://github.com/yzh5310/TideList/releases/latest/download/TideList-Setup.exe) · [下载 Android 安装包](https://github.com/yzh5310/TideList/releases/download/v0.3.8/TideList-0.3.8.apk) · [查看最新版本](https://github.com/yzh5310/TideList/releases/latest)
+[下载 Windows 安装包](https://github.com/yzh5310/TideList/releases/latest/download/TideList-Setup.exe) · [下载 Android 安装包](https://github.com/yzh5310/TideList/releases/download/v0.3.9/TideList-0.3.9.apk) · [查看最新版本](https://github.com/yzh5310/TideList/releases/latest)
 
 [下载 macOS 测试版（Apple 芯片 / Intel）](https://github.com/yzh5310/TideList/releases/tag/v0.3.7-mac.2)　未经 Apple Developer ID 签名及公证，尚未在 Mac 真机验证，系统可能阻止启动。
 
-第一次打开，可以点 **「先体验一下」**，用模拟歌单试一轮，无需登录。想整理自己的歌单时，再连接网易云音乐。
+Windows 和 Android 0.3.9 首次打开时，可点 **「不连接，先体验」**，用合成音乐试一轮。点「已了解，继续」后，应用会尝试恢复已记住的账号。设置和登录页都能离线查看免责声明与隐私政策。
 
 ## 边听边选
 
@@ -63,7 +63,7 @@ Windows 和 Android 每次重新打开歌单开始初选时，都会重新洗牌
 ## 安装与同步
 
 - **Windows 64 位**　下载 `TideList-Setup.exe`。当前安装包未做 Windows 代码签名。
-- **Android**　下载 `.apk` 安装。0.3.7 公开版可使用同签名的 0.3.8 安装包升级。
+- **Android**　下载 `.apk` 安装。0.3.8 公开版可使用同签名的 0.3.9 安装包升级。
 
 ### 想在手机上接着电脑的进度选歌？
 
