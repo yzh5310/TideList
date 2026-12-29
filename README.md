@@ -8,11 +8,17 @@
 
 这是个人开发的独立第三方工具。连接网易云音乐和酷我音乐使用非官方接口，可能遇到登录限制或接口失效。建议先用合成片段试一轮，再决定是否连接。[使用说明与免责声明](#使用说明与免责声明) · [隐私政策](#隐私政策) · [反馈问题](https://github.com/yzh5310/TideList/issues)
 
-[下载 Windows 安装包](https://github.com/yzh5310/TideList/releases/latest/download/TideList-Setup.exe) · [下载 Android 安装包](https://github.com/yzh5310/TideList/releases/download/v0.3.14/TideList-0.3.14.apk) · [查看最新版本](https://github.com/yzh5310/TideList/releases/latest)
+[下载 Windows 安装包](https://github.com/yzh5310/TideList/releases/latest/download/TideList-Setup.exe) · [下载 Android 安装包](https://github.com/yzh5310/TideList/releases/download/v0.3.21/TideList-0.3.21.apk) · [查看最新版本](https://github.com/yzh5310/TideList/releases/latest)
 
 [下载 macOS 测试版（Apple 芯片 / Intel）](https://github.com/yzh5310/TideList/releases/tag/v0.3.7-mac.2)　未经 Apple Developer ID 签名及公证，尚未在 Mac 真机验证，系统可能阻止启动。
 
-Windows 和 Android 0.3.14 首次打开时，可点 **「不连接，先体验」**，用合成音乐试一轮。点「已了解，继续」后，应用会尝试恢复已记住的账号。设置和登录页都能离线查看免责声明与隐私政策。
+Windows 和 Android 0.3.21 首次打开时，可点 **「不连接，先体验」**，用合成音乐试一轮。点「已了解，继续」后，应用会尝试恢复已记住的账号。设置和登录页都能离线查看免责声明与隐私政策。
+
+## 0.3.21 的试听体验
+
+- 切歌时，新封面准备好后再与上一张交叠淡入，背景颜色跟着封面渐变。
+- 轻点封面暂停试听，封面会轻轻缩小。再次播放时回弹，进度条显示已播和剩余时间。
+- 调整了连续选歌时的按键反馈、底部控制栏和设置界面。喜欢更少动画的用户可在设置中开启「减少动态效果」。
 
 ## 用本地文件试听副歌
 
@@ -71,7 +77,7 @@ Windows 和 Android 每次重新打开歌单开始初选时，都会重新洗牌
 ## 安装与同步
 
 - **Windows 64 位**　下载 `TideList-Setup.exe`。当前安装包未做 Windows 代码签名。
-- **Android**　下载 `.apk` 安装。0.3.9 公开版可使用同签名的 0.3.14 安装包升级。
+- **Android**　下载 `.apk` 安装。已安装 0.3.14 公开版的用户可直接安装 0.3.21 升级。
 
 ### 想在手机上接着电脑的进度选歌？
 
